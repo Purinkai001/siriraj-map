@@ -13,10 +13,10 @@ import {
 } from "../../config/srisavarindhiraFloorOverlays";
 
 export default function SrisavarindhiraPage() {
-  const [activeFloor, setActiveFloor] = useState<FloorNumber | null>(null);
+  const [activeFloor, setActiveFloor] = useState<FloorNumber>(1);
 
   const activeFloorMap = useMemo(
-    () => srisavarindhiraFloors.find((floorMap) => floorMap.floor === activeFloor) ?? null,
+    () => srisavarindhiraFloors.find((floorMap) => floorMap.floor === activeFloor)!,
     [activeFloor]
   );
 
@@ -29,18 +29,15 @@ export default function SrisavarindhiraPage() {
         Back
       </Link>
 
-      {activeFloorMap && (
-        <FloorMapViewer
-          floorMap={activeFloorMap}
-          overlays={srisavarindhiraFloorOverlays[activeFloorMap.floor]}
-          aspectRatio={floorMapAspectRatio}
-        />
-      )}
+      <FloorMapViewer
+        floorMap={activeFloorMap}
+        overlays={srisavarindhiraFloorOverlays[activeFloorMap.floor]}
+        aspectRatio={floorMapAspectRatio}
+      />
 
       <FloorStack
         floors={srisavarindhiraFloors}
         activeFloor={activeFloor}
-        compact={activeFloor !== null}
         onSelect={setActiveFloor}
       />
 
