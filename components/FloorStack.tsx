@@ -106,7 +106,7 @@ export default function FloorStack({ floors, activeFloor, onSelect }: FloorStack
           let xOffset = 0;
           let yOffset = 0;
           if (isActive) {
-            const rad = ((layout.rotate + 90) * Math.PI) / 180;
+            const rad = ((layout.rotate - 90) * Math.PI) / 180;
             const distance = 50;
             xOffset = distance * Math.sin(rad);
             yOffset = -distance * Math.cos(rad);
