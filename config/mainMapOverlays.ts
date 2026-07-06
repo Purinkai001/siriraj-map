@@ -16,43 +16,43 @@ export const mainMapImage = {
 export const mainMapOverlays: MainMapOverlay[] = [
   {
     id: "srisavarindhira",
-    name: "Srisavarindhira",
+    name: "อาคารศรีสวรินทิรา (Srisavarindhira)",
     href: "/Srisavarindhira",
-    x: "61%",
-    y: "38%",
-    width: "19%",
-    height: "9%"
-  },
-  {
-    id: "area-2",
-    name: "Area 2",
-    x: "15%",
-    y: "33%",
-    width: "14%",
-    height: "10%"
-  },
-  {
-    id: "area-3",
-    name: "Area 3",
-    x: "34%",
-    y: "28%",
+    x: "59%",
+    y: "39%",
     width: "15%",
-    height: "10%"
+    height: "12%"
   },
   {
-    id: "area-4",
-    name: "Area 4",
-    x: "42%",
-    y: "54%",
-    width: "18%",
-    height: "9%"
+    id: "inter-pi-shaped",
+    name: "ตึก ๑๐๐ ปี สมเด็จพระศรีนครินทร์ (INTER PI-SHAPED)",
+    x: "15%",
+    y: "31%",
+    width: "10%",
+    height: "21%"
   },
   {
-    id: "area-5",
-    name: "Area 5",
-    x: "64%",
-    y: "56%",
+    id: "simd-clinic",
+    name: "ศาลาศิริราช 100 ปี (SIMD Clinic)",
+    x: "26%",
+    y: "30%",
+    width: "12%",
+    height: "16%"
+  },
+  {
+    id: "sitt-building",
+    name: "อาคารเฉลิมพระเกียรติ (SITT)",
+    x: "39%",
+    y: "41%",
     width: "13%",
-    height: "14%"
+    height: "8%"
+  },
+  {
+    id: "ratchaphaethayalai-hall",
+    name: "หอประชุมราชแพทยาลัย (SIPO / SIET)",
+    x: "45%",
+    y: "56%",
+    width: "9%",
+    height: "7%"
   }
 ];
